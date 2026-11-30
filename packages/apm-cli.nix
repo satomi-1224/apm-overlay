@@ -18,13 +18,13 @@
 }:
 buildPythonApplication rec {
   pname = "apm-cli";
-  version = "0.9.2";
+  version = "0.39.2";
   pyproject = true;
 
   src = fetchPypi {
     pname = "apm_cli";
     inherit version;
-    hash = "sha256-hWh8A0+0LjLRjVKqy4awQp+6/z38JDD916zHPOMBxHM=";
+    hash = "sha256-N3rhrdGFaE9ekjfo8UE6kPsBfX1FsdH9JpxPWM3uy54=";
   };
 
   build-system = [ setuptools ];
